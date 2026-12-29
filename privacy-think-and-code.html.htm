@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Think and Code | Hita Studio ID</title>
+  <meta name="description" content="Privacy Policy for Think and Code (com.hitastudio.thinkandcode) by Hita Studio ID." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1c1e1c;
+      --muted: #5a605a;
+      --line: #dfe3de;
+      --line-strong: #c2c8c1;
+      --accent: #1d6b3e;
+      --accent-hover: #144f2d;
+      --subtle-bg: #f6f7f5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #121412;
+        --text: #e6eae5;
+        --muted: #98a197;
+        --line: #282d28;
+        --line-strong: #3b423b;
+        --accent: #5ec287;
+        --accent-hover: #81d4a3;
+        --subtle-bg: #181b18;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #121412;
+      --text: #e6eae5;
+      --muted: #98a197;
+      --line: #282d28;
+      --line-strong: #3b423b;
+      --accent: #5ec287;
+      --accent-hover: #81d4a3;
+      --subtle-bg: #181b18;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 58px;
+      padding: 10px 0;
+    }
+
+    .site-brand {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      letter-spacing: -0.01em;
+    }
+
+    .site-brand:hover {
+      color: var(--accent);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .lang-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      padding: 2px 0;
+      cursor: pointer;
+    }
+
+    .ctrl-btn:hover {
+      color: var(--text);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      color: var(--text);
+      font-weight: 600;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .sep {
+      color: var(--line-strong);
+      user-select: none;
+    }
+
+    /* Document Content */
+    main {
+      padding: 40px 0 64px;
+    }
+
+    .doc-kicker {
+      margin: 0 0 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0 0 22px;
+      font-size: clamp(1.75rem, 3.6vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    .meta-list {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 6px 20px;
+      margin: 0 0 28px;
+      padding: 16px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      font-size: 0.92rem;
+    }
+
+    .meta-list dt {
+      color: var(--muted);
+    }
+
+    .meta-list dd {
+      margin: 0;
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--subtle-bg);
+      padding: 1px 5px;
+      border: 1px solid var(--line);
+    }
+
+    .meta-list code {
+      background: transparent;
+      border: 0;
+      padding: 0;
+    }
+
+    .lead {
+      margin: 0 0 14px;
+      font-size: 1rem;
+    }
+
+    .toc {
+      margin: 26px 0 36px;
+      padding: 16px 20px;
+      background-color: var(--subtle-bg);
+      border-left: 2px solid var(--accent);
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 20px;
+      columns: 2;
+      column-gap: 24px;
+      font-size: 0.9rem;
+    }
+
+    .toc li {
+      margin-bottom: 4px;
+      break-inside: avoid;
+    }
+
+    .toc a {
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 1.16rem;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      scroll-margin-top: 76px;
+    }
+
+
+    p {
+      margin: 0 0 13px;
+    }
+
+    ul {
+      margin: 6px 0 16px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      font-weight: 600;
+    }
+
+    .contact-block {
+      margin-top: 12px;
+      padding: 4px 0 4px 16px;
+      border-left: 2px solid var(--line-strong);
+      font-size: 0.95rem;
+    }
+
+    .contact-block p {
+      margin: 4px 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding: 20px 0 36px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    @media (max-width: 600px) {
+      .meta-list {
+        grid-template-columns: 1fr;
+        gap: 2px 0;
+      }
+
+      .meta-list dd {
+        margin-bottom: 8px;
+      }
+
+      .meta-list dd:last-child {
+        margin-bottom: 0;
+      }
+
+      .toc ol {
+        columns: 1;
+      }
+
+      main {
+        padding-top: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="site-brand" href="https://hitastudio.my.id/" target="_blank" rel="noopener noreferrer">Hita Studio ID</a>
+      <div class="controls">
+        <nav class="lang-group" aria-label="Language">
+          <button type="button" class="ctrl-btn lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <span class="sep" aria-hidden="true">/</span>
+          <button type="button" class="ctrl-btn lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        </nav>
+        <span class="sep" aria-hidden="true">|</span>
+        <button type="button" class="ctrl-btn" id="theme-toggle" aria-label="Toggle color theme">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ENGLISH VERSION (DEFAULT) -->
+    <article id="policy-en" lang="en">
+      <p class="doc-kicker">Legal &middot; Privacy Policy</p>
+      <h1>Privacy Policy for Think and Code</h1>
+
+      <dl class="meta-list">
+        <dt>Application</dt>
+        <dd>Think and Code</dd>
+        <dt>Developer</dt>
+        <dd>Hita Studio ID</dd>
+        <dt>Package Name</dt>
+        <dd><code>com.hitastudio.thinkandcode</code></dd>
+        <dt>Last Updated</dt>
+        <dd>December 29, 2026</dd>
+      </dl>
+
+      <p class="lead">
+        This Privacy Policy explains how <strong>Hita Studio ID</strong> handles information and user privacy for the mobile game <strong>Think and Code</strong> on Google Play.
+      </p>
+      <p>
+        In short: Think and Code does not collect, transmit, sell, or share personal or sensitive user data. There are no user accounts, no login, no ads, and no third-party analytics SDKs inside the game. Your game progress stays on your own device.
+      </p>
+
+      <nav class="toc" aria-label="Contents">
+        <p class="toc-title">Contents</p>
+        <ol>
+          <li><a href="#en-1">Data collection and sharing</a></li>
+          <li><a href="#en-2">Local storage</a></li>
+          <li><a href="#en-3">Google Play platform services</a></li>
+          <li><a href="#en-4">App permissions</a></li>
+          <li><a href="#en-5">Data security</a></li>
+          <li><a href="#en-6">Retention and deletion</a></li>
+          <li><a href="#en-7">Children's privacy</a></li>
+          <li><a href="#en-8">External links</a></li>
+          <li><a href="#en-9">Your privacy rights</a></li>
+          <li><a href="#en-10">Changes to this policy</a></li>
+          <li><a href="#en-11">Contact</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="en-1">1. Data We Access, Collect, Use, and Share</h2>
+      <p>
+        Think and Code is an offline educational logic game built to introduce basic programming ideas such as movement commands, loops, and logic.
+      </p>
+      <ul>
+        <li><strong>Personal and sensitive user data:</strong> We do not access, collect, send to external servers, use, or share personal or sensitive data (such as your name, email address, phone number, location, contacts, photos, microphone, camera, payment info, or advertising ID).</li>
+        <li><strong>Accounts:</strong> The game does not require or offer account registration, sign-in, or cloud profiles.</li>
+        <li><strong>Ads and analytics:</strong> The game has no advertisements and does not include third-party ad networks, trackers, or behavioral analytics SDKs.</li>
+        <li><strong>Device identifiers:</strong> The game code does not collect or link persistent device identifiers (such as IMEI, IMSI, or SIM serial numbers) or App Set IDs.</li>
+        <li><strong>Third-party sharing:</strong> Because we do not collect user data through the game, we do not sell, rent, trade, or share personal user data with any third party.</li>
+      </ul>
+
+      <h2 id="en-2">2. Local Data Storage</h2>
+      <p>
+        Game progress, cleared levels, and in-game settings (such as audio or language preferences) are stored locally inside the app's private storage on your Android device. None of this data is uploaded to Hita Studio ID or external servers.
+      </p>
+
+      <h2 id="en-3">3. Platform-Level Services (Google Play)</h2>
+      <p>
+        While the game itself collects no user data, buying and downloading it through Google Play involves Google services governed by Google's own privacy policy:
+      </p>
+      <ul>
+        <li><strong>Google Play Store and billing:</strong> Since Think and Code is distributed as a paid app, payment processing, purchase receipts, and store downloads are handled directly by Google Play. Hita Studio ID never receives your card or payment account details.</li>
+        <li><strong>Google Play Automatic Protection:</strong> When enabled on Google Play builds, Google Play's installer check verifies that the app was installed from an authorized source. It works offline and may connect through the Google Play Store app periodically if the device stays offline for an extended time.</li>
+      </ul>
+      <p>
+        Data processed by Google Play is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </p>
+
+      <h2 id="en-4">4. App Permissions</h2>
+      <p>
+        Think and Code runs with minimal system access and does not request sensitive runtime permissions such as location, camera, microphone, contacts, SMS, or call logs.
+      </p>
+
+      <h2 id="en-5">5. Data Security and Handling</h2>
+      <p>
+        Because no personal data is collected and no external game servers are operated, gameplay data never leaves your device. Local saves stay inside Android's sandboxed app storage. If you voluntarily send us a support email, we only access it to reply to you through encrypted connections provided by our email service.
+      </p>
+
+      <h2 id="en-6">6. Data Retention and Deletion</h2>
+      <ul>
+        <li><strong>Local game data:</strong> Progress and settings stay on your device only while the app is installed. You can permanently delete them anytime via Android settings (<em>Settings &gt; Apps &gt; Think and Code &gt; Storage &gt; Clear storage</em>) or by uninstalling the game.</li>
+        <li><strong>Account and server data:</strong> Because there are no user accounts or remote game servers, there is no server-side account data to delete.</li>
+        <li><strong>Support emails:</strong> Emails sent to our contact address are kept only as long as needed to answer and resolve your inquiry. You can ask us to delete your email thread at any time using the contact details below.</li>
+      </ul>
+
+      <h2 id="en-7">7. Children's Privacy</h2>
+      <p>
+        We do not knowingly collect, request, or store personal information from children under 13 (or the minimum age required in your country). If you are a parent or guardian and believe a child has emailed us personal information, please contact us so we can remove it right away.
+      </p>
+
+      <h2 id="en-8">8. External Links</h2>
+      <p>
+        The game or this page may link to external websites (such as our main studio website or this policy). Clicking a link opens your device's browser. We are not responsible for the content or privacy practices of external sites.
+      </p>
+
+      <h2 id="en-9">9. International Users and Your Rights</h2>
+      <p>
+        Depending on where you live — including the EEA, United Kingdom, Switzerland, Indonesia, Malaysia, and other regions — local data protection laws may give you rights to access, correct, restrict, or delete personal data. Hita Studio ID holds no personal gameplay profile for Think and Code, and you are always welcome to email us regarding any correspondence or privacy questions.
+      </p>
+
+      <h2 id="en-10">10. Changes to This Policy</h2>
+      <p>
+        If a future update adds features that change how data is handled (such as online multiplayer, cloud saves, analytics, or ads), we will update this page and our Google Play Data safety declaration before releasing that update. The "Last Updated" date at the top reflects the latest version.
+      </p>
+
+      <h2 id="en-11">11. Contact</h2>
+      <p>
+        For questions, privacy requests, or email deletion requests regarding Think and Code, contact:
+      </p>
+      <div class="contact-block">
+        <p><strong>Developer:</strong> Hita Studio ID</p>
+        <p><strong>Email:</strong> <a href="mailto:hita.studio.game@gmail.com">hita.studio.game@gmail.com</a></p>
+        <p><strong>Website:</strong> <a href="https://hitastudio.my.id/" target="_blank" rel="noopener noreferrer">https://hitastudio.my.id/</a></p>
+      </div>
+    </article>
+
+    <!-- INDONESIAN VERSION -->
+    <article id="policy-id" lang="id" hidden>
+      <p class="doc-kicker">Legal &middot; Kebijakan Privasi</p>
+      <h1>Kebijakan Privasi Think and Code</h1>
+
+      <dl class="meta-list">
+        <dt>Aplikasi</dt>
+        <dd>Think and Code</dd>
+        <dt>Pengembang</dt>
+        <dd>Hita Studio ID</dd>
+        <dt>Nama Paket</dt>
+        <dd><code>com.hitastudio.thinkandcode</code></dd>
+        <dt>Terakhir Diperbarui</dt>
+        <dd>29 Desember 2026</dd>
+      </dl>
+
+      <p class="lead">
+        Kebijakan Privasi ini menjelaskan bagaimana <strong>Hita Studio ID</strong> menangani informasi dan privasi pengguna untuk game mobile <strong>Think and Code</strong> di Google Play.
+      </p>
+      <p>
+        Singkatnya: Think and Code tidak mengumpulkan, mengirimkan, menjual, atau membagikan data pribadi maupun data sensitif pengguna. Game ini tidak memakai akun pengguna, login, iklan, maupun SDK analitik pihak ketiga. Progres permainan sepenuhnya tersimpan di perangkat Anda sendiri.
+      </p>
+
+      <nav class="toc" aria-label="Daftar isi">
+        <p class="toc-title">Daftar isi</p>
+        <ol>
+          <li><a href="#id-1">Pengumpulan dan pembagian data</a></li>
+          <li><a href="#id-2">Penyimpanan lokal</a></li>
+          <li><a href="#id-3">Layanan platform Google Play</a></li>
+          <li><a href="#id-4">Izin aplikasi</a></li>
+          <li><a href="#id-5">Keamanan data</a></li>
+          <li><a href="#id-6">Retensi dan penghapusan</a></li>
+          <li><a href="#id-7">Privasi anak</a></li>
+          <li><a href="#id-8">Tautan eksternal</a></li>
+          <li><a href="#id-9">Hak privasi pengguna</a></li>
+          <li><a href="#id-10">Perubahan kebijakan</a></li>
+          <li><a href="#id-11">Kontak</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="id-1">1. Data yang Diakses, Dikumpulkan, Digunakan, dan Dibagikan</h2>
+      <p>
+        Think and Code adalah game edukasi logika offline yang dibuat untuk memperkenalkan konsep dasar pemrograman seperti perintah gerak, perulangan, dan logika.
+      </p>
+      <ul>
+        <li><strong>Data pribadi dan sensitif:</strong> Kami tidak mengakses, mengumpulkan, mengirim ke server eksternal, menggunakan, atau membagikan data pribadi maupun sensitif (seperti nama, email, nomor telepon, lokasi, kontak, foto, mikrofon, kamera, info pembayaran, atau ID iklan).</li>
+        <li><strong>Akun pengguna:</strong> Game ini tidak mewajibkan maupun menyediakan pendaftaran akun, login, atau profil cloud.</li>
+        <li><strong>Iklan dan analitik:</strong> Tidak ada iklan di dalam game dan tidak ada jaringan iklan pihak ketiga, pelacak, maupun SDK analitik perilaku pengguna.</li>
+        <li><strong>Pengenal perangkat:</strong> Kode game tidak mengumpulkan atau mengaitkan pengenal perangkat permanen (seperti IMEI, IMSI, atau nomor seri SIM) maupun App Set ID.</li>
+        <li><strong>Pembagian ke pihak ketiga:</strong> Karena kami tidak mengumpulkan data pengguna melalui game ini, tidak ada data pribadi yang dijual, disewakan, ditukar, atau dibagikan ke pihak ketiga mana pun.</li>
+      </ul>
+
+      <h2 id="id-2">2. Penyimpanan Data Lokal</h2>
+      <p>
+        Progres permainan, level yang sudah selesai, serta pengaturan game (seperti suara atau bahasa) hanya disimpan secara lokal di penyimpanan privat aplikasi pada perangkat Android Anda. Data ini tidak pernah diunggah ke Hita Studio ID atau server eksternal mana pun.
+      </p>
+
+      <h2 id="id-3">3. Layanan Tingkat Platform (Google Play)</h2>
+      <p>
+        Walaupun game ini sendiri tidak mengumpulkan data pengguna, pembelian dan pengunduhan melalui Google Play melibatkan layanan platform Google yang tunduk pada kebijakan privasi Google:
+      </p>
+      <ul>
+        <li><strong>Google Play Store dan pembayaran:</strong> Karena Think and Code dijual sebagai aplikasi berbayar, proses pembayaran, bukti transaksi, dan unduhan ditangani langsung oleh Google Play. Hita Studio ID tidak pernah menerima detail kartu atau akun pembayaran Anda.</li>
+        <li><strong>Perlindungan Otomatis Google Play:</strong> Bila diaktifkan pada build Google Play, pemeriksaan installer membantu memastikan aplikasi dipasang dari sumber resmi. Fitur ini berjalan offline dan dapat terhubung berkala lewat aplikasi Google Play Store jika perangkat cukup lama tidak tersambung ke internet.</li>
+      </ul>
+      <p>
+        Data yang diproses oleh Google Play mengikuti <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a>.
+      </p>
+
+      <h2 id="id-4">4. Izin Aplikasi</h2>
+      <p>
+        Think and Code berjalan dengan akses sistem minimal dan tidak meminta izin sensitif saat runtime seperti lokasi, kamera, mikrofon, kontak, SMS, atau riwayat panggilan.
+      </p>
+
+      <h2 id="id-5">5. Keamanan dan Penanganan Data</h2>
+      <p>
+        Karena tidak ada data pribadi yang dikumpulkan dan game tidak menggunakan server eksternal, data permainan Anda tidak pernah keluar dari perangkat. Data simpanan lokal berada di direktori terisolasi (sandbox) Android. Email dukungan yang dikirim secara sukarela hanya dibuka untuk membalas pertanyaan Anda melalui koneksi terenkripsi penyedia layanan email.
+      </p>
+
+      <h2 id="id-6">6. Kebijakan Retensi dan Penghapusan Data</h2>
+      <ul>
+        <li><strong>Data lokal game:</strong> Progres dan pengaturan hanya tersimpan di perangkat selama aplikasi terpasang. Anda dapat menghapus permanen seluruhnya kapan saja lewat pengaturan Android (<em>Setelan &gt; Aplikasi &gt; Think and Code &gt; Penyimpanan &gt; Hapus data</em>) atau dengan menghapus pemasangan (uninstall) aplikasi.</li>
+        <li><strong>Akun dan data server:</strong> Karena tidak ada fitur akun maupun server game jarak jauh, tidak ada data akun sisi server untuk dihapus.</li>
+        <li><strong>Email dukungan:</strong> Pesan yang dikirim ke alamat kontak kami hanya disimpan selama diperlukan untuk menjawab dan menyelesaikan masalah Anda. Anda dapat meminta penghapusan riwayat email tersebut kapan saja lewat kontak di bawah.</li>
+      </ul>
+
+      <h2 id="id-7">7. Privasi Anak</h2>
+      <p>
+        Kami tidak secara sengaja mengumpulkan, meminta, atau menyimpan informasi pribadi dari anak di bawah 13 tahun (atau usia minimum sesuai peraturan di negara Anda). Jika Anda orang tua atau wali dan merasa seorang anak pernah mengirim informasi pribadi lewat email, silakan hubungi kami agar segera kami hapus.
+      </p>
+
+      <h2 id="id-8">8. Tautan Eksternal</h2>
+      <p>
+        Game atau halaman ini dapat berisi tautan ke situs luar (seperti situs utama studio kami atau halaman ini). Membuka tautan akan meluncurkan browser perangkat Anda. Kami tidak bertanggung jawab atas isi maupun praktik privasi situs pihak ketiga.
+      </p>
+
+      <h2 id="id-9">9. Pengguna Internasional dan Hak Anda</h2>
+      <p>
+        Tergantung negara tempat tinggal Anda — termasuk EEA, Inggris Raya, Swiss, Indonesia, Malaysia, dan wilayah lain — hukum perlindungan data setempat dapat memberi Anda hak untuk mengakses, memperbaiki, membatasi, atau menghapus data pribadi. Hita Studio ID tidak menyimpan profil data pribadi pemain dari aktivitas bermain Think and Code, dan Anda selalu dapat menghubungi kami untuk pertanyaan privasi atau email korespondensi.
+      </p>
+
+      <h2 id="id-10">10. Perubahan Kebijakan</h2>
+      <p>
+        Jika pembaruan di masa depan menambahkan fitur yang memengaruhi penanganan data (misalnya multiplayer daring, penyimpanan cloud, analitik, atau iklan), halaman ini dan formulir Keamanan Data di Play Console akan diperbarui sebelum pembaruan tersebut dirilis. Tanggal "Terakhir Diperbarui" di atas menunjukkan revisi terbaru.
+      </p>
+
+      <h2 id="id-11">11. Kontak</h2>
+      <p>
+        Untuk pertanyaan, permintaan privasi, atau permintaan penghapusan email terkait Think and Code, silakan hubungi:
+      </p>
+      <div class="contact-block">
+        <p><strong>Pengembang:</strong> Hita Studio ID</p>
+        <p><strong>Email:</strong> <a href="mailto:hita.studio.game@gmail.com">hita.studio.game@gmail.com</a></p>
+        <p><strong>Situs Web:</strong> <a href="https://hitastudio.my.id/" target="_blank" rel="noopener noreferrer">https://hitastudio.my.id/</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Hita Studio ID</span>
+      <a href="https://hitastudio.my.id/" target="_blank" rel="noopener noreferrer">hitastudio.my.id</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const articles = {
+        en: document.getElementById("policy-en"),
+        id: document.getElementById("policy-id"),
+      };
+      const langButtons = document.querySelectorAll(".lang-btn");
+      const themeBtn = document.getElementById("theme-toggle");
+      const titles = {
+        en: "Privacy Policy — Think and Code | Hita Studio ID",
+        id: "Kebijakan Privasi — Think and Code | Hita Studio ID",
+      };
+
+      function setLanguage(lang, updateHash) {
+        const active = lang === "id" ? "id" : "en";
+        root.lang = active;
+        document.title = titles[active];
+
+        articles.en.hidden = active !== "en";
+        articles.id.hidden = active !== "id";
+
+        langButtons.forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.lang === active));
+        });
+
+        if (updateHash) {
+          history.replaceState(null, "", "#" + active);
+        }
+      }
+
+      function syncThemeLabel(isDark) {
+        themeBtn.textContent = isDark ? "Light" : "Dark";
+      }
+
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      let currentTheme = prefersDark ? "dark" : "light";
+      syncThemeLabel(currentTheme === "dark");
+
+      themeBtn.addEventListener("click", () => {
+        currentTheme = currentTheme === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", currentTheme);
+        syncThemeLabel(currentTheme === "dark");
+      });
+
+      langButtons.forEach((btn) => {
+        btn.addEventListener("click", () => setLanguage(btn.dataset.lang, true));
+      });
+
+      const hash = window.location.hash.replace("#", "").toLowerCase();
+      const startId = hash === "id" || hash.startsWith("id-");
+      setLanguage(startId ? "id" : "en", false);
+
+      if (hash && document.getElementById(hash)) {
+        document.getElementById(hash).scrollIntoView();
+      }
+    })();
+  </script>
+</body>
+</html>
